@@ -1,4 +1,4 @@
-Welcome to the wiq_es6b wiki!
+# Bienvenido a la wiki de wiq_es6b!
 
  | Colaboradores | Identificadores|
  |---------- | ------------- |
@@ -8,5 +8,6 @@ Welcome to the wiq_es6b wiki!
  | Luis Miguel Gómez | UO277310 |
  | Emilio García | UO287892 |
 
-[Acta 1](https://github.com/Arquisoft/wiq_es6b/wiki/Acta-02%E2%80%9002%E2%80%902024)
-[Acta 2](https://github.com/Arquisoft/wiq_es6b/wiki/Acta-09%E2%80%9002%E2%80%902024)
+## 📜Actas disponibles
+1. [02-02-2024](https://github.com/Arquisoft/wiq_es6b/wiki/Acta-02%E2%80%9002%E2%80%902024)
+2. [09-02-2024](https://github.com/Arquisoft/wiq_es6b/wiki/Acta-09%E2%80%9002%E2%80%902024)
