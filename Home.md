@@ -14,3 +14,4 @@ http://172.187.208.162:3000/
 1. [02-02-2024](https://github.com/Arquisoft/wiq_es6b/wiki/Acta-02%E2%80%9002%E2%80%902024)
 2. [09-02-2024](https://github.com/Arquisoft/wiq_es6b/wiki/Acta-09%E2%80%9002%E2%80%902024)
 3. [16-2-2024](https://github.com/Arquisoft/wiq_es6b/wiki/Acta-16%E2%80%9002%E2%80%902024)
+4. [22-02-2024](https://github.com/Arquisoft/wiq_es6b/wiki/Acta-22%E2%80%9002%E2%80%902024)
