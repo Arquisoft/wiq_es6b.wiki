@@ -9,6 +9,7 @@
  | Emilio García | UO287892 |
 
 http://172.187.208.162:3000/
+https://arquisoft.github.io/wiq_es6b/
 
 ## 📜Actas disponibles
 1. [02-02-2024](https://github.com/Arquisoft/wiq_es6b/wiki/Acta-02%E2%80%9002%E2%80%902024)
