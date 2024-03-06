@@ -1,12 +1,12 @@
 # Bienvenido a la wiki de wiq_es6b!
 
- | Colaboradores | Identificadores|
- |---------- | ------------- |
- | Sergio Díaz | UO287627 |
- | Laura Menéndez | UO283055 |
- | Jesús García | UO285427 |
- | Luis Miguel Gómez | UO277310 |
- | Emilio García | UO287892 |
+ | Colaboradores | Identificadores |
+ | ------------- | ------------- |
+ | Sergio Díaz | [UO287627](https://github.com/uo287627) |
+ | Laura Menéndez | [UO283055](https://github.com/uo283055) |
+ | Jesús García | [UO285427](https://github.com/uo285427) |
+ | Luis Miguel Gómez | [UO277310](https://github.com/uo277310) |
+ | Emilio García | [UO287892](https://github.com/EmilioGarciaFernandez) |
 
 http://172.187.208.162:3000/
 
