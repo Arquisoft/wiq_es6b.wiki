@@ -6,7 +6,6 @@
  | Laura Menéndez | [UO283055](https://github.com/uo283055) |
  | Jesús García | [UO285427](https://github.com/uo285427) |
  | Luis Miguel Gómez | [UO277310](https://github.com/uo277310) |
- | Emilio García | [UO287892](https://github.com/EmilioGarciaFernandez) |
 
 http://51.142.17.139:3000/
 
