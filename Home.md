@@ -21,3 +21,4 @@ https://arquisoft.github.io/wiq_es6b/
 7. [08-03-2024](https://github.com/Arquisoft/wiq_es6b/wiki/Acta-7:-08%E2%80%9003%E2%80%902024)
 8. [14-03-2024](https://github.com/Arquisoft/wiq_es6b/wiki/Acta-8:-14%E2%80%9003%E2%80%902024)
 9. [15-03-2024](https://github.com/Arquisoft/wiq_es6b/wiki/Acta-9:-15%E2%80%9003%E2%80%902024)
+10. [22-03-2024](https://github.com/Arquisoft/wiq_es6b/wiki/Acta-10:-22%E2%80%9003%E2%80%902024)
