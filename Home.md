@@ -31,8 +31,9 @@ https://arquisoft.github.io/wiq_es6b/
 17. [02-05-2024](https://github.com/Arquisoft/wiq_es6b/wiki/Acta-17:-02%E2%80%9005%E2%80%902024)
 
 ## 🏛️Decisiones arquitectonicas
-1.
-2.
-3.
-4.
-5.
+1. 
+2. 
+3. 
+4. 
+5. 
+6. 
