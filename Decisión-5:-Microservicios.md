@@ -1,0 +1,2 @@
+# Microservicios
+Permite descomponer la aplicación en distintos componentes independientes, que facilitan la escalabilidad y el despliegue independiente. También resulta mas sencillo a la hora de su mantenimiento.
