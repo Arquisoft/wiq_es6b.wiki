@@ -1,2 +1,2 @@
 # Node.js
-Para interactuar con la base de datos decidimos usar Node.js. Es una entorno de ejecucion muy conocido para el desarrollo del back-end de aplicaciones web, por lo que creemos que es buena idea usarlo.
+Para interactuar con la base de datos decidimos usar Node.js. Es una entorno de ejecución muy conocido para el desarrollo del back-end de aplicaciones web, por lo que creemos que es buena idea usarlo.
