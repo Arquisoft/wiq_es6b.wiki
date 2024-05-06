@@ -1,0 +1,2 @@
+# React.js
+Hemos decidido usar React.js puesto que es una de las librerias mas populares de java. Tambien hay personas del equipo de desarrollo familiarizadas con el uso de esta libreria, por lo que pueden ayudar al resto del equipo con la implementacion del front-end.
