@@ -31,9 +31,9 @@ https://arquisoft.github.io/wiq_es6b/
 17. [02-05-2024](https://github.com/Arquisoft/wiq_es6b/wiki/Acta-17:-02%E2%80%9005%E2%80%902024)
 
 ## 🏛️Decisiones arquitectonicas
-1. 
-2. 
-3. 
-4. 
-5. 
-6. 
+1. [React.js](https://github.com/Arquisoft/wiq_es6b/wiki/Decisi%C3%B3n-1:-React.js)
+2. [Javascript](https://github.com/Arquisoft/wiq_es6b/wiki/Decisi%C3%B3n-2:-Javascript)
+3. [Mongodb Cloud](https://github.com/Arquisoft/wiq_es6b/wiki/Decisi%C3%B3n-3:-Mongodb-Cloud)
+4. [Node.js](https://github.com/Arquisoft/wiq_es6b/wiki/Decisi%C3%B3n-4:-Node.js)
+5. [Microservicios](https://github.com/Arquisoft/wiq_es6b/wiki/Decisi%C3%B3n-5:-Microservicios)
+6. [Azure](https://github.com/Arquisoft/wiq_es6b/wiki/Decisi%C3%B3n-6:-Azure)
