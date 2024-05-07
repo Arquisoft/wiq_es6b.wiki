@@ -9,7 +9,7 @@
 
 Aplicación: http://20.117.186.225:3000/
 
-OpenAPI: http://20.117.186.225:8000/api-doc/
+API: http://20.117.186.225:8000/api-doc/
 
 Documentación: https://arquisoft.github.io/wiq_es6b/
 
